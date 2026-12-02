@@ -14,9 +14,9 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png'],
         manifest: {
           id: '/',
-          name: "SKM'S J.M. Patel College of Commerce — Committees Portal",
-          short_name: "SKM'S J.M. Patel",
-          description: "Official progressive web portal for SKM'S J.M. Patel College of Commerce featuring committees, notices, events, and campus gallery.",
+          name: 'Campus Committees Portal',
+          short_name: 'Committees',
+          description: 'Progressive web portal featuring campus committees, notices, events, and gallery.',
           theme_color: '#1e3a8a',
           background_color: '#f8fafc',
           display: 'standalone',

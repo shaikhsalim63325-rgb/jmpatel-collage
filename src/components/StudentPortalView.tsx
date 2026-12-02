@@ -8,9 +8,7 @@ import {
   ExternalLink,
   FileText,
   Image as ImageIcon,
-  Mail,
   MapPin,
-  Phone,
   RefreshCw,
   Search,
 } from 'lucide-react';
@@ -649,81 +647,36 @@ export const StudentPortalView: React.FC<StudentPortalViewProps> = ({
   if (activeSection === 'home') {
     return (
       <div className="space-y-8">
-        {/* Hero Split */}
-        <section className="grid grid-cols-1 lg:grid-cols-12 gap-0 items-stretch rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden">
-          <div className="lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
-            <div>
-              <p className="text-xs font-semibold text-blue-700 dark:text-blue-400">
-                SKM&apos;S J.M. Patel College of Commerce · Mumbai-90
-              </p>
-              <h1 className="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white text-balance">
-                Campus Committees, Notices &amp; Student Activities
-              </h1>
-              <p className="mt-3 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-                Official portal for verified circulars, upcoming events, and photo galleries across
-                SKM&apos;S J.M. Patel College of Commerce committees.
-              </p>
-            </div>
-
-            <div className="flex flex-wrap items-center gap-3">
-              <button
-                type="button"
-                onClick={() => onChangeSection('notices')}
-                className="min-h-[44px] px-5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-              >
-                Browse Notices Feed
-              </button>
-              <button
-                type="button"
-                onClick={() => onChangeSection('events')}
-                className="min-h-[44px] px-5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-              >
-                Upcoming Events
-              </button>
-            </div>
+        {/* Hero Banner */}
+        <section className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 overflow-hidden p-6 sm:p-8 flex flex-col justify-between gap-6">
+          <div>
+            <p className="text-xs font-semibold text-blue-700 dark:text-blue-400">
+              Campus Committees Portal
+            </p>
+            <h1 className="mt-2 text-2xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white text-balance">
+              Campus Committees, Notices &amp; Student Activities
+            </h1>
+            <p className="mt-3 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Official portal for verified circulars, upcoming events, and photo galleries across
+              campus committees.
+            </p>
           </div>
 
-          <div className="lg:col-span-5 bg-slate-50/80 dark:bg-slate-800/40 border-t lg:border-t-0 lg:border-l border-slate-200 dark:border-slate-800 p-6 sm:p-7 flex flex-col items-center justify-center text-center">
-            <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-white p-2.5 border border-slate-200 dark:border-slate-700 flex items-center justify-center shadow-sm">
-              <img
-                src="/assets/aistudio/image_7a27b95d.png"
-                alt="SKM'S J.M. Patel College of Commerce Seal"
-                referrerPolicy="no-referrer"
-                className="w-full h-full object-contain"
-              />
-            </div>
-
-            <div className="mt-4 space-y-1.5 max-w-md">
-              <p className="text-xs font-medium text-slate-600 dark:text-slate-300">
-                Sanskardham Kelavani Mandal&apos;s
-              </p>
-              <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
-                SKM&apos;S J.M. Patel College of Commerce
-              </h2>
-              <p className="text-xs font-semibold text-blue-800 dark:text-blue-300 pt-0.5">
-                Gujarati Linguistic Minority Institute
-              </p>
-              <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
-                Affiliated to University of Mumbai and Recognized u/s(f) and 12(b) by UGC
-              </p>
-            </div>
-
-            <div className="mt-4 pt-3.5 border-t border-slate-200/80 dark:border-slate-700/80 w-full flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs font-medium text-slate-700 dark:text-slate-200">
-              <a
-                href="tel:+918779494145"
-                className="inline-flex items-center gap-1.5 hover:text-blue-700 dark:hover:text-blue-400 transition-colors tabular-nums"
-              >
-                <Phone className="w-3.5 h-3.5 text-blue-800 dark:text-blue-400 shrink-0" aria-hidden="true" />
-                <span>+91 87794 94145</span>
-              </a>
-              <a
-                href="mailto:jmpcollege@gmail.com"
-                className="inline-flex items-center gap-1.5 hover:text-blue-700 dark:hover:text-blue-400 transition-colors"
-              >
-                <Mail className="w-3.5 h-3.5 text-blue-800 dark:text-blue-400 shrink-0" aria-hidden="true" />
-                <span>jmpcollege@gmail.com</span>
-              </a>
-            </div>
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() => onChangeSection('notices')}
+              className="min-h-[44px] px-5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Browse Notices Feed
+            </button>
+            <button
+              type="button"
+              onClick={() => onChangeSection('events')}
+              className="min-h-[44px] px-5 rounded-xl border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-800 dark:text-slate-200 text-sm font-semibold transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Upcoming Events
+            </button>
           </div>
         </section>
 
@@ -910,7 +863,7 @@ export const StudentPortalView: React.FC<StudentPortalViewProps> = ({
       <div className="space-y-6">
         {filterHeader(
           'Campus Notices Feed',
-          "Verified circulars and announcements published across SKM'S J.M. Patel College of Commerce committees."
+          'Verified circulars and announcements published across campus committees.'
         )}
 
         {noticesError && (

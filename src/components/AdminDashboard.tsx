@@ -476,7 +476,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <p className="text-xs font-semibold text-blue-700 dark:text-blue-400">
-            Principal Control Center · SKM&apos;S J.M. Patel College of Commerce
+            Principal Control Center
           </p>
           <h1 className="mt-1 text-2xl font-bold text-slate-900 dark:text-white">
             College Administration &amp; Analytics
@@ -689,7 +689,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 Per-Committee Activity Summary
               </h2>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Members, notices, events, and resources across SKM&apos;S J.M. Patel College of Commerce committees
+                Members, notices, events, and resources across all committees
               </p>
             </div>
             <div className="overflow-x-auto">

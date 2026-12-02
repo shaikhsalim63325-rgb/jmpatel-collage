@@ -44,7 +44,7 @@ export const PWAInstallButton: React.FC<PWAInstallButtonProps> = ({ compact = fa
             <div className="w-full max-w-sm rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-xl">
               <div className="flex items-start justify-between gap-4">
                 <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                  Install SKM&apos;S J.M. Patel College of Commerce
+                  Install Committees Portal
                 </h3>
                 <button
                   type="button"

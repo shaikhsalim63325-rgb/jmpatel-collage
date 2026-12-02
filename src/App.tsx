@@ -17,7 +17,6 @@ import {
 } from 'lucide-react';
 import { AdminDashboard, type AdminTab } from './components/AdminDashboard';
 import { AuthModal } from './components/AuthModal';
-import { CollegeLogo } from './components/CollegeLogo';
 import { CommitteeDashboard, type CommitteeTab } from './components/CommitteeDashboard';
 import { ForcePasswordChangeModal } from './components/ForcePasswordChangeModal';
 import { OfflineIndicator } from './components/OfflineIndicator';
@@ -291,10 +290,9 @@ export default function App() {
       {/* Desktop Sidebar (256px) */}
       <aside className="hidden md:flex md:w-64 md:flex-col md:fixed md:inset-y-0 border-r border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 z-30">
         <div className="h-16 px-5 border-b border-slate-200 dark:border-slate-800 flex items-center gap-3">
-          <CollegeLogo className="w-9 h-9 shrink-0" />
           <div className="min-w-0">
             <p className="text-sm font-bold text-slate-900 dark:text-white truncate">
-              SKM&apos;S J.M. Patel College of Commerce
+              Committees Portal
             </p>
             <p className="text-[11px] text-slate-500 dark:text-slate-400 truncate">
               {profile?.role === 'admin'
@@ -379,9 +377,8 @@ export default function App() {
       {/* Mobile Compact Top Bar (52px) */}
       <header className="md:hidden sticky top-0 z-30 h-[52px] px-4 border-b border-slate-200 dark:border-slate-800 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5 min-w-0">
-          <CollegeLogo className="w-8 h-8 shrink-0" />
-          <span className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white truncate">
-            SKM&apos;S J.M. Patel College of Commerce
+          <span className="text-sm font-bold text-slate-900 dark:text-white truncate">
+            Committees Portal
           </span>
         </div>
         <div className="flex items-center gap-1.5 shrink-0">

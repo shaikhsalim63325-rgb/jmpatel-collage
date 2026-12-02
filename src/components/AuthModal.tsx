@@ -13,7 +13,6 @@ import {
 } from 'lucide-react';
 import * as api from '../services/api';
 import type { Profile } from '../types/portal';
-import { CollegeLogo } from './CollegeLogo';
 
 export type AuthModalMode = 'login' | 'register' | 'forgot_password' | 'setup_principal';
 
@@ -113,16 +112,13 @@ export const AuthModal: React.FC<AuthModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 backdrop-blur-sm p-4 overflow-y-auto">
       <div className="w-full max-w-md rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-7 shadow-xl my-auto">
         <div className="flex items-start justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <CollegeLogo className="w-10 h-10 shrink-0" />
-            <div>
-              <h2 className="text-lg font-bold text-slate-900 dark:text-white leading-tight">
-                SKM&apos;S J.M. Patel College of Commerce
-              </h2>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Sign in with your college or personal email
-              </p>
-            </div>
+          <div>
+            <h2 className="text-lg font-bold text-slate-900 dark:text-white leading-tight">
+              Committees Portal
+            </h2>
+            <p className="text-xs text-slate-500 dark:text-slate-400">
+              Sign in with your registered email
+            </p>
           </div>
           {onClose && (
             <button
@@ -277,8 +273,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({
         {mode === 'register' && (
           <form onSubmit={handleRegisterSubmit} className="mt-5 space-y-4">
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              New student at SKM&apos;S J.M. Patel College of Commerce? Register using your real email
-              address.
+              New student? Register using your real email address.
             </p>
 
             <div>
